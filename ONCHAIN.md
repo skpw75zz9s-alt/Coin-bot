@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-11-29T01:57:38 UTC_
+_Updated 2026-11-29T10:10:21 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 67 trending tokens, 55 priced, 3 passed flow checks, 3 holder-checked
+- Last scan: 62 trending tokens, 46 priced, 4 passed flow checks, 4 holder-checked
 
 ## Open positions
 
@@ -22,40 +22,54 @@ None yet.
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $71.04K = 13.1% of $543.76K mcap
-CATALYST: not visible; pool 182h old on pumpswap, 24h -26%, 1h -3%
+LIQUIDITY: $83.60K = 11.2% of $744.47K mcap
+CATALYST: not visible; pool 190h old on pumpswap, 24h +1%, 1h +3%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $543.76K - $598.14K
-TAKE PROFIT: $815.64K sell 40%, $1.36M sell 40%, rest trails 30%
-INVALIDATION: $407.82K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $744.47K - $818.92K
+TAKE PROFIT: $1.12M sell 40%, $1.86M sell 40%, rest trails 30%
+INVALIDATION: $558.36K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: 6h trend +1%. Against it: holder data not visible.
 
 ### MoonBoy `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $90.51K = 11.7% of $776.91K mcap
-CATALYST: not visible; pool 29h old on pumpswap, 24h +118%, 1h -5%
+LIQUIDITY: $101.50K = 10.5% of $966.02K mcap
+CATALYST: not visible; pool 38h old on pumpswap, 24h +69%, 1h -6%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $776.91K - $854.60K
-TAKE PROFIT: $1.17M sell 40%, $1.94M sell 40%, rest trails 30%
-INVALIDATION: $582.68K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $966.02K - $1.06M
+TAKE PROFIT: $1.45M sell 40%, $2.42M sell 40%, rest trails 30%
+INVALIDATION: $724.52K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: buyers 1.3x sellers in 1h; 1h volume 44% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: buyers 1.4x sellers in 1h; 1h volume 11% of liquidity. Against it: holder data not visible.
 
-### JIMMY `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
+### FIONA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $74.59K = 12.6% of $592.83K mcap
-CATALYST: not visible; pool 125h old on pumpswap, 24h -29%, 1h +2%
+LIQUIDITY: $98.11K = 13.2% of $744.92K mcap
+CATALYST: not visible; pool 229h old on pumpswap, 24h -54%, 1h +0%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $592.83K - $652.11K
-TAKE PROFIT: $889.24K sell 40%, $1.48M sell 40%, rest trails 30%
-INVALIDATION: $444.62K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $744.92K - $819.41K
+TAKE PROFIT: $1.12M sell 40%, $1.86M sell 40%, rest trails 30%
+INVALIDATION: $558.69K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: 1h volume 15% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: buyers 1.4x sellers in 1h. Against it: holder data not visible.
+
+### SIDOOR `zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor`
+```
+VERDICT: SKIP
+SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
+HOLDER BASE: not visible
+LIQUIDITY: $80.07K = 7.8% of $1.03M mcap
+CATALYST: not visible; pool 181h old on meteora, 24h +87%, 1h -4%
+BIGGEST RISK: holder data not visible
+ENTRY ZONE: $1.03M - $1.13M
+TAKE PROFIT: $1.54M sell 40%, $2.57M sell 40%, rest trails 30%
+INVALIDATION: $771.30K mcap, or liquidity -30%, or 1h sells > 2x buys
+```
+**Who is my exit liquidity?** Working for it: 6h trend +22%. Against it: holder data not visible.
 
