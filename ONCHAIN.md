@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-03T11:59:05 UTC_
+_Updated 2026-12-04T07:47:41 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 56 trending tokens, 40 priced, 1 passed flow checks, 1 holder-checked
+- Last scan: 61 trending tokens, 47 priced, 1 passed flow checks, 1 holder-checked
 
 ## Open positions
 
@@ -22,12 +22,12 @@ None yet.
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $70.18K = 21.0% of $333.54K mcap
-CATALYST: not visible; pool 37h old on raydium, 24h -55%, 1h -3%
+LIQUIDITY: $74.91K = 20.6% of $364.42K mcap
+CATALYST: not visible; pool 56h old on raydium, 24h -12%, 1h +5%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $333.54K - $366.89K
-TAKE PROFIT: $500.31K sell 40%, $833.85K sell 40%, rest trails 30%
-INVALIDATION: $250.16K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $364.42K - $400.87K
+TAKE PROFIT: $546.64K sell 40%, $911.06K sell 40%, rest trails 30%
+INVALIDATION: $273.32K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: 1h volume 14% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: +5% in 1h; 1h volume 16% of liquidity. Against it: holder data not visible.
 
