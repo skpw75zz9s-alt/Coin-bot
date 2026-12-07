@@ -1,6 +1,6 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-06T20:21:34 UTC_
+_Updated 2026-12-07T02:01:10 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
