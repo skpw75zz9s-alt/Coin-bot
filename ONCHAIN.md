@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-11T21:29:46 UTC_
+_Updated 2026-12-12T11:27:25 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 56 trending tokens, 45 priced, 2 passed flow checks, 2 holder-checked
+- Last scan: 47 trending tokens, 37 priced, 1 passed flow checks, 1 holder-checked
 
 ## Open positions
 
@@ -22,26 +22,12 @@ None yet.
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $82.29K = 7.9% of $1.04M mcap
-CATALYST: not visible; pool 57h old on pumpswap, 24h -21%, 1h -9%
+LIQUIDITY: $105.07K = 6.6% of $1.59M mcap
+CATALYST: not visible; pool 71h old on pumpswap, 24h +110%, 1h +12%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.04M - $1.14M
-TAKE PROFIT: $1.56M sell 40%, $2.59M sell 40%, rest trails 30%
-INVALIDATION: $777.66K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.59M - $1.75M
+TAKE PROFIT: $2.38M sell 40%, $3.97M sell 40%, rest trails 30%
+INVALIDATION: $1.19M mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: 1h volume 180% of liquidity; 6h trend +5%. Against it: holder data not visible.
-
-### Poppy `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-```
-VERDICT: SKIP
-SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
-HOLDER BASE: not visible
-LIQUIDITY: $44.48K = 14.4% of $308.19K mcap
-CATALYST: not visible; pool 102h old on pumpswap, 24h +165%, 1h -13%
-BIGGEST RISK: holder data not visible
-ENTRY ZONE: $308.19K - $339.01K
-TAKE PROFIT: $462.28K sell 40%, $770.47K sell 40%, rest trails 30%
-INVALIDATION: $231.14K mcap, or liquidity -30%, or 1h sells > 2x buys
-```
-**Who is my exit liquidity?** Working for it: buyers 1.8x sellers in 1h; 1h volume 22% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: +12% in 1h; 1h volume 40% of liquidity; 6h trend +10%. Against it: holder data not visible.
 
