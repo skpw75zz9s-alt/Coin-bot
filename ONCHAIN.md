@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-12T11:27:25 UTC_
+_Updated 2026-12-13T03:13:05 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 47 trending tokens, 37 priced, 1 passed flow checks, 1 holder-checked
+- Last scan: 63 trending tokens, 47 priced, 1 passed flow checks, 1 holder-checked
 
 ## Open positions
 
@@ -17,17 +17,17 @@ None yet.
 
 ## Latest analyst calls
 
-### TWO `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+### LAURA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $105.07K = 6.6% of $1.59M mcap
-CATALYST: not visible; pool 71h old on pumpswap, 24h +110%, 1h +12%
+LIQUIDITY: $88.10K = 10.5% of $839.00K mcap
+CATALYST: not visible; pool 177h old on pumpswap, 24h +136%, 1h +14%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.59M - $1.75M
-TAKE PROFIT: $2.38M sell 40%, $3.97M sell 40%, rest trails 30%
-INVALIDATION: $1.19M mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $839.00K - $922.91K
+TAKE PROFIT: $1.26M sell 40%, $2.10M sell 40%, rest trails 30%
+INVALIDATION: $629.25K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: +12% in 1h; 1h volume 40% of liquidity; 6h trend +10%. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: +14% in 1h; buyers 2.1x sellers in 1h; 1h volume 31% of liquidity; 6h trend +40%. Against it: holder data not visible.
 
