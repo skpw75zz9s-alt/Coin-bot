@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-15T04:06:01 UTC_
+_Updated 2026-12-16T00:25:43 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 60 trending tokens, 42 priced, 3 passed flow checks, 3 holder-checked
+- Last scan: 61 trending tokens, 48 priced, 4 passed flow checks, 4 holder-checked
 
 ## Open positions
 
@@ -22,12 +22,12 @@ None yet.
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $63.45K = 5.6% of $1.13M mcap
-CATALYST: not visible; pool 174h old on raydium, 24h -18%, 1h -0%
+LIQUIDITY: $67.28K = 5.2% of $1.30M mcap
+CATALYST: not visible; pool 194h old on raydium, 24h +13%, 1h -2%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.13M - $1.24M
-TAKE PROFIT: $1.69M sell 40%, $2.82M sell 40%, rest trails 30%
-INVALIDATION: $846.26K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.30M - $1.42M
+TAKE PROFIT: $1.94M sell 40%, $3.24M sell 40%, rest trails 30%
+INVALIDATION: $971.40K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
 **Who is my exit liquidity?** Working for it: buyers 2.8x sellers in 1h. Against it: holder data not visible.
 
@@ -36,26 +36,40 @@ INVALIDATION: $846.26K mcap, or liquidity -30%, or 1h sells > 2x buys
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $156.11K = 4.8% of $3.24M mcap
-CATALYST: not visible; pool 136h old on pumpswap, 24h +57%, 1h -2%
+LIQUIDITY: $181.86K = 4.3% of $4.18M mcap
+CATALYST: not visible; pool 156h old on pumpswap, 24h +50%, 1h +4%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $3.24M - $3.56M
-TAKE PROFIT: $4.86M sell 40%, $8.10M sell 40%, rest trails 30%
-INVALIDATION: $2.43M mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $4.18M - $4.60M
+TAKE PROFIT: $6.28M sell 40%, $10.46M sell 40%, rest trails 30%
+INVALIDATION: $3.14M mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: 1h volume 51% of liquidity; 6h trend +8%. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: 1h volume 19% of liquidity. Against it: holder data not visible.
 
 ### BROK `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $92.93K = 10.8% of $862.65K mcap
-CATALYST: not visible; pool 68h old on pumpswap, 24h -9%, 1h -13%
+LIQUIDITY: $154.87K = 6.7% of $2.32M mcap
+CATALYST: not visible; pool 88h old on pumpswap, 24h +221%, 1h +4%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $862.65K - $948.92K
-TAKE PROFIT: $1.29M sell 40%, $2.16M sell 40%, rest trails 30%
-INVALIDATION: $646.99K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $2.32M - $2.55M
+TAKE PROFIT: $3.47M sell 40%, $5.79M sell 40%, rest trails 30%
+INVALIDATION: $1.74M mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: buyers 1.9x sellers in 1h; 1h volume 17% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: 1h volume 20% of liquidity. Against it: holder data not visible.
+
+### NOVA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+```
+VERDICT: SKIP
+SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
+HOLDER BASE: not visible
+LIQUIDITY: $47.21K = 11.3% of $417.80K mcap
+CATALYST: not visible; pool 124h old on pumpswap, 24h +108%, 1h +8%
+BIGGEST RISK: holder data not visible
+ENTRY ZONE: $417.80K - $459.58K
+TAKE PROFIT: $626.70K sell 40%, $1.04M sell 40%, rest trails 30%
+INVALIDATION: $313.35K mcap, or liquidity -30%, or 1h sells > 2x buys
+```
+**Who is my exit liquidity?** Working for it: +8% in 1h; 1h volume 17% of liquidity. Against it: holder data not visible.
 
