@@ -6,12 +6,12 @@
   "day": null,
   "fees_total": 0.0,
   "halted": null,
-  "last_run": "2026-12-20T20:09:59",
+  "last_run": "2026-12-20T23:36:55",
   "last_scan": {
-    "candidates": 58,
+    "candidates": 64,
     "holder_checked": 3,
     "passed_flow": 3,
-    "priced": 43
+    "priced": 48
   },
   "mode": "paper",
   "months": {},
