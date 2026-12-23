@@ -1,6 +1,6 @@
 # Memecoin desk status
 
-_Updated 2026-12-23T07:07:44 UTC · mode **paper**_
+_Updated 2026-12-23T15:43:17 UTC · mode **paper**_
 
 ## Subscription
 
@@ -9,20 +9,19 @@ _Updated 2026-12-23T07:07:44 UTC · mode **paper**_
 
 ## Trading pot
 
-- Equity: $452.40 (started $500.00, -8.8% incl. reserve)
-- Cash: $396.75 · in positions: $55.65
-- Realized P&L: $-42.78 · fees paid: $4.33
+- Equity: $451.18 (started $500.00, -9.0% incl. reserve)
+- Cash: $451.18 · in positions: $0.00
+- Realized P&L: $-45.02 · fees paid: $4.47
 
 ## Open positions
 
-| Coin | Entry | Now | P&L | Since |
-|---|---|---|---|---|
-| DOGE_USD | 0.049972746 | 0.049189 | -1.6% | 2026-12-20 14:23 |
+None.
 
 ## Recent trades
 
 | Coin | Exit | Reason | P&L |
 |---|---|---|---|
+| DOGE_USD | 2026-12-23 15:43 | time-stop | $-2.24 (-4.0%) |
 | TRUMP_USD | 2026-11-20 20:01 | stop-loss | $-8.75 (-14.8%) |
 | BONK_USD | 2026-11-20 11:24 | stop-loss | $-5.89 (-10.0%) |
 | PEPE_USD | 2026-11-20 03:02 | stop-loss | $-6.46 (-10.9%) |
@@ -38,4 +37,4 @@ _Updated 2026-12-23T07:07:44 UTC · mode **paper**_
 | PUMP_USD | 2026-10-22 06:42 | trailing-stop | $+3.39 (+5.4%) |
 | BONK_USD | 2026-10-22 06:42 | trailing-stop | $+0.47 (+0.7%) |
 
-Win rate 4/14 (29%).
+Win rate 4/15 (27%).

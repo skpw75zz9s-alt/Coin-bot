@@ -1,15 +1,17 @@
 {
-  "cash": 400.5380692479187,
+  "cash": 454.9753883775443,
   "consecutive_errors": 0,
-  "cooldowns": {},
+  "cooldowns": {
+    "DOGE_USD": 1798083797008
+  },
   "created_at": "2026-10-18T03:04:39",
   "day": {
     "date": "2026-12-23",
     "start_equity": 453.9693081490407
   },
-  "fees_total": 4.33405831891709,
+  "fees_total": 4.4704927027006125,
   "halted": null,
-  "last_run": "2026-12-23T07:07:44",
+  "last_run": "2026-12-23T15:43:17",
   "mode": "paper",
   "months": {
     "2026-10": {
@@ -19,20 +21,15 @@
     "2026-11": {
       "realized": -31.289072075169877,
       "swept": 0.0
+    },
+    "2026-12": {
+      "realized": -2.2426808703744356,
+      "swept": 0.0
     }
   },
   "peak_equity": 518.3286420849797,
-  "positions": {
-    "DOGE_USD": {
-      "cost_usd": 56.68,
-      "entry_price": 0.049972746,
-      "entry_ts": 1797776617749,
-      "peak_price": 0.050578,
-      "qty": 1131.3826940788886,
-      "reason": "breakout +0.6% over 24-bar high, volume x4.2, prior RSI 57"
-    }
-  },
-  "realized_pnl_total": -42.781930752081294,
+  "positions": {},
+  "realized_pnl_total": -45.02461162245573,
   "reserve_usd": 3.791835,
   "starting_equity": 500.0,
   "trades": [
@@ -203,6 +200,18 @@
       "pnl_pct": -0.14750836264970052,
       "proceeds_usd": 50.569803927619766,
       "reason": "stop-loss"
+    },
+    {
+      "cost_usd": 56.68,
+      "entry_price": 0.049972746,
+      "entry_ts": 1797776617749,
+      "exit_price": 0.048236334,
+      "exit_ts": 1798040597008,
+      "instrument": "DOGE_USD",
+      "pnl": -2.2426808703744356,
+      "pnl_pct": -0.039567411262781155,
+      "proceeds_usd": 54.437319129625564,
+      "reason": "time-stop"
     }
   ],
   "unswept_profit": 0.0,
