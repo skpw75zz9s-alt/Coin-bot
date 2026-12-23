@@ -4,12 +4,12 @@
   "cooldowns": {},
   "created_at": "2026-10-18T03:04:39",
   "day": {
-    "date": "2026-12-22",
-    "start_equity": 451.1204865253501
+    "date": "2026-12-23",
+    "start_equity": 453.9693081490407
   },
   "fees_total": 4.33405831891709,
   "halted": null,
-  "last_run": "2026-12-22T19:12:06",
+  "last_run": "2026-12-23T00:23:05",
   "mode": "paper",
   "months": {
     "2026-10": {
@@ -27,7 +27,7 @@
       "cost_usd": 56.68,
       "entry_price": 0.049972746,
       "entry_ts": 1797776617749,
-      "peak_price": 0.049972746,
+      "peak_price": 0.050578,
       "qty": 1131.3826940788886,
       "reason": "breakout +0.6% over 24-bar high, volume x4.2, prior RSI 57"
     }

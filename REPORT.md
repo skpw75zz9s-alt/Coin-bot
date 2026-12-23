@@ -1,6 +1,6 @@
 # Memecoin desk status
 
-_Updated 2026-12-22T19:12:06 UTC · mode **paper**_
+_Updated 2026-12-23T00:23:05 UTC · mode **paper**_
 
 ## Subscription
 
@@ -9,15 +9,15 @@ _Updated 2026-12-22T19:12:06 UTC · mode **paper**_
 
 ## Trading pot
 
-- Equity: $450.65 (started $500.00, -9.1% incl. reserve)
-- Cash: $396.75 · in positions: $53.90
+- Equity: $453.97 (started $500.00, -8.4% incl. reserve)
+- Cash: $396.75 · in positions: $57.22
 - Realized P&L: $-42.78 · fees paid: $4.33
 
 ## Open positions
 
 | Coin | Entry | Now | P&L | Since |
 |---|---|---|---|---|
-| DOGE_USD | 0.049972746 | 0.047641 | -4.7% | 2026-12-20 14:23 |
+| DOGE_USD | 0.049972746 | 0.050578 | +1.2% | 2026-12-20 14:23 |
 
 ## Recent trades
 
