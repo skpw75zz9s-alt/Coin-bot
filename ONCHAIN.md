@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2026-12-27T20:08:01 UTC_
+_Updated 2026-12-27T23:57:41 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 61 trending tokens, 46 priced, 2 passed flow checks, 2 holder-checked
+- Last scan: 58 trending tokens, 43 priced, 2 passed flow checks, 2 holder-checked
 
 ## Open positions
 
@@ -22,26 +22,26 @@ None yet.
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $110.41K = 7.9% of $1.40M mcap
-CATALYST: not visible; pool 164h old on pumpswap, 24h +10%, 1h +3%
+LIQUIDITY: $95.27K = 9.0% of $1.06M mcap
+CATALYST: not visible; pool 167h old on pumpswap, 24h -22%, 1h -19%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.40M - $1.54M
-TAKE PROFIT: $2.10M sell 40%, $3.50M sell 40%, rest trails 30%
-INVALIDATION: $1.05M mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.06M - $1.17M
+TAKE PROFIT: $1.59M sell 40%, $2.66M sell 40%, rest trails 30%
+INVALIDATION: $796.95K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: buyers 1.8x sellers in 1h; 1h volume 22% of liquidity. Against it: holder data not visible.
 
 ### Pilly `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $130.98K = 13.6% of $959.82K mcap
-CATALYST: not visible; pool 140h old on pumpswap, 24h -5%, 1h -2%
+LIQUIDITY: $138.47K = 12.8% of $1.08M mcap
+CATALYST: not visible; pool 144h old on pumpswap, 24h +8%, 1h +22%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $959.82K - $1.06M
-TAKE PROFIT: $1.44M sell 40%, $2.40M sell 40%, rest trails 30%
-INVALIDATION: $719.86K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.08M - $1.19M
+TAKE PROFIT: $1.62M sell 40%, $2.70M sell 40%, rest trails 30%
+INVALIDATION: $809.72K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: buyers 1.3x sellers in 1h; 6h trend +7%. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: +22% in 1h; 1h volume 19% of liquidity; 6h trend +2%. Against it: holder data not visible.
 
