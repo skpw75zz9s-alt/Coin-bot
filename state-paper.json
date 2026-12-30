@@ -1,15 +1,15 @@
 {
-  "cash": 454.9753883775443,
+  "cash": 398.5753883775443,
   "consecutive_errors": 0,
   "cooldowns": {},
   "created_at": "2026-10-18T03:04:39",
   "day": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "start_equity": 451.1835533775443
   },
-  "fees_total": 4.4704927027006125,
+  "fees_total": 4.6114927027006125,
   "halted": null,
-  "last_run": "2026-12-29T23:27:43",
+  "last_run": "2026-12-30T06:02:44",
   "mode": "paper",
   "months": {
     "2026-10": {
@@ -26,7 +26,16 @@
     }
   },
   "peak_equity": 518.3286420849797,
-  "positions": {},
+  "positions": {
+    "PEPE_USD": {
+      "cost_usd": 56.4,
+      "entry_price": 3.838662e-06,
+      "entry_ts": 1798610564418,
+      "peak_price": 3.838662e-06,
+      "qty": 14655887.910943968,
+      "reason": "breakout +0.5% over 24-bar high, volume x3.2, prior RSI 58"
+    }
+  },
   "realized_pnl_total": -45.02461162245573,
   "reserve_usd": 3.791835,
   "starting_equity": 500.0,
