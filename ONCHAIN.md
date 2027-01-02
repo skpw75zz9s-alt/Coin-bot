@@ -1,11 +1,11 @@
 # On-chain desk (Solana, paper)
 
-_Updated 2027-01-02T02:51:14 UTC_
+_Updated 2027-01-02T10:04:32 UTC_
 
 - Equity $500.00 (started $500.00, +0.0% incl. reserve)
 - Subscription this month $0.00 / $20.00 · reserve $0.00
 - Realized P&L $+0.00 · fees $0.00
-- Last scan: 71 trending tokens, 49 priced, 2 passed flow checks, 2 holder-checked
+- Last scan: 56 trending tokens, 42 priced, 4 passed flow checks, 4 holder-checked
 
 ## Open positions
 
@@ -17,31 +17,59 @@ None yet.
 
 ## Latest analyst calls
 
+### Max `6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh`
+```
+VERDICT: SKIP
+SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
+HOLDER BASE: not visible
+LIQUIDITY: $125.99K = 6.9% of $1.83M mcap
+CATALYST: not visible; pool 134h old on pumpswap, 24h -40%, 1h +4%
+BIGGEST RISK: holder data not visible
+ENTRY ZONE: $1.83M - $2.02M
+TAKE PROFIT: $2.75M sell 40%, $4.59M sell 40%, rest trails 30%
+INVALIDATION: $1.38M mcap, or liquidity -30%, or 1h sells > 2x buys
+```
+**Who is my exit liquidity?** Working for it: 1h volume 17% of liquidity. Against it: holder data not visible.
+
 ### SIR `9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $92.72K = 6.2% of $1.51M mcap
-CATALYST: not visible; pool 74h old on pumpswap, 24h +166%, 1h -11%
+LIQUIDITY: $80.34K = 7.1% of $1.13M mcap
+CATALYST: not visible; pool 82h old on pumpswap, 24h +28%, 1h -7%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.51M - $1.66M
-TAKE PROFIT: $2.26M sell 40%, $3.77M sell 40%, rest trails 30%
-INVALIDATION: $1.13M mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.13M - $1.25M
+TAKE PROFIT: $1.70M sell 40%, $2.83M sell 40%, rest trails 30%
+INVALIDATION: $849.11K mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: 1h volume 88% of liquidity. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: 1h volume 47% of liquidity. Against it: holder data not visible.
 
 ### AINN `kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump`
 ```
 VERDICT: SKIP
 SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
 HOLDER BASE: not visible
-LIQUIDITY: $88.99K = 8.2% of $1.09M mcap
-CATALYST: not visible; pool 70h old on pumpswap, 24h -1%, 1h +33%
+LIQUIDITY: $116.60K = 6.4% of $1.83M mcap
+CATALYST: not visible; pool 77h old on pumpswap, 24h +71%, 1h -11%
 BIGGEST RISK: holder data not visible
-ENTRY ZONE: $1.09M - $1.20M
-TAKE PROFIT: $1.63M sell 40%, $2.72M sell 40%, rest trails 30%
-INVALIDATION: $817.48K mcap, or liquidity -30%, or 1h sells > 2x buys
+ENTRY ZONE: $1.83M - $2.01M
+TAKE PROFIT: $2.74M sell 40%, $4.57M sell 40%, rest trails 30%
+INVALIDATION: $1.37M mcap, or liquidity -30%, or 1h sells > 2x buys
 ```
-**Who is my exit liquidity?** Working for it: +33% in 1h; 1h volume 55% of liquidity; 6h trend +50%. Against it: holder data not visible.
+**Who is my exit liquidity?** Working for it: 1h volume 60% of liquidity; 6h trend +57%. Against it: holder data not visible.
+
+### SAM `EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE`
+```
+VERDICT: SKIP
+SMART MONEY: not visible (needs a paid wallet-tracking source); confidence lowered
+HOLDER BASE: not visible
+LIQUIDITY: $43.48K = 13.9% of $313.45K mcap
+CATALYST: not visible; pool 47h old on pumpswap, 24h +1%, 1h -5%
+BIGGEST RISK: holder data not visible
+ENTRY ZONE: $313.45K - $344.80K
+TAKE PROFIT: $470.18K sell 40%, $783.63K sell 40%, rest trails 30%
+INVALIDATION: $235.09K mcap, or liquidity -30%, or 1h sells > 2x buys
+```
+**Who is my exit liquidity?** Working for it: 1h volume 25% of liquidity; 6h trend +38%. Against it: holder data not visible.
 
